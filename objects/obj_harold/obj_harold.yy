@@ -1,0 +1,43 @@
+{
+  "spriteId": {
+    "name": "spr_harold",
+    "path": "sprites/spr_harold/spr_harold.yy",
+  },
+  "solid": false,
+  "visible": true,
+  "spriteMaskId": {
+    "name": "spr_medium_shadow",
+    "path": "sprites/spr_medium_shadow/spr_medium_shadow.yy",
+  },
+  "persistent": false,
+  "parentObjectId": {
+    "name": "obj_enemy_dad",
+    "path": "objects/obj_enemy_dad/obj_enemy_dad.yy",
+  },
+  "physicsObject": false,
+  "physicsSensor": false,
+  "physicsShape": 1,
+  "physicsGroup": 0,
+  "physicsDensity": 0.5,
+  "physicsRestitution": 0.1,
+  "physicsLinearDamping": 0.1,
+  "physicsAngularDamping": 0.1,
+  "physicsFriction": 0.2,
+  "physicsStartAwake": true,
+  "physicsKinematic": false,
+  "physicsShapePoints": [],
+  "eventList": [
+    {"isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,"parent":{"name":"obj_harold","path":"objects/obj_harold/obj_harold.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+    {"isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,"parent":{"name":"obj_harold","path":"objects/obj_harold/obj_harold.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+  ],
+  "properties": [],
+  "overriddenProperties": [],
+  "parent": {
+    "name": "Harold",
+    "path": "folders/Objects/Matter/Entities/Enemies/Harold.yy",
+  },
+  "resourceVersion": "1.0",
+  "name": "obj_harold",
+  "tags": [],
+  "resourceType": "GMObject",
+}

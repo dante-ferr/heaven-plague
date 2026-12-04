@@ -1,0 +1,17 @@
+GERAL:
+Corrigir bug nas animações
+
+KAEL:
+- Corrigir bug de esoada fantasma
+
+HAROLD:
+- Melhorar ataque de pulo
+- Melhorar ataque
+- Corrigir ataque, que sempre dá dano
+
+LEAD KICKER:
+
+GOOGY:
+
+KNIGHT:
+

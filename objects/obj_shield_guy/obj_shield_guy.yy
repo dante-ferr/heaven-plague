@@ -1,0 +1,43 @@
+{
+  "spriteId": {
+    "name": "spr_shield_guy",
+    "path": "sprites/spr_shield_guy/spr_shield_guy.yy",
+  },
+  "solid": false,
+  "visible": true,
+  "spriteMaskId": {
+    "name": "spr_medium_shadow",
+    "path": "sprites/spr_medium_shadow/spr_medium_shadow.yy",
+  },
+  "persistent": false,
+  "parentObjectId": {
+    "name": "obj_enemy_dad",
+    "path": "objects/obj_enemy_dad/obj_enemy_dad.yy",
+  },
+  "physicsObject": false,
+  "physicsSensor": false,
+  "physicsShape": 1,
+  "physicsGroup": 0,
+  "physicsDensity": 0.5,
+  "physicsRestitution": 0.1,
+  "physicsLinearDamping": 0.1,
+  "physicsAngularDamping": 0.1,
+  "physicsFriction": 0.2,
+  "physicsStartAwake": true,
+  "physicsKinematic": false,
+  "physicsShapePoints": [],
+  "eventList": [
+    {"isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,"parent":{"name":"obj_shield_guy","path":"objects/obj_shield_guy/obj_shield_guy.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+    {"isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,"parent":{"name":"obj_shield_guy","path":"objects/obj_shield_guy/obj_shield_guy.yy",},"resourceVersion":"1.0","name":"","tags":[],"resourceType":"GMEvent",},
+  ],
+  "properties": [],
+  "overriddenProperties": [],
+  "parent": {
+    "name": "Shield Guy",
+    "path": "folders/Objects/Matter/Entities/Enemies/Shield Guy.yy",
+  },
+  "resourceVersion": "1.0",
+  "name": "obj_shield_guy",
+  "tags": [],
+  "resourceType": "GMObject",
+}
