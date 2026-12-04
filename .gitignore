@@ -1,0 +1,41 @@
+# GameMaker IDE caches / temp / build output
+*.resource_order
+*.old
+*.bak
+*.tmp
+*.orig
+/tmp/
+/temp/
+/cache/
+/Cache/
+/build/
+/output/
+/.gmx_cache/
+*.gmlite
+*.gmx.bak
+
+# Compiled / packaged builds
+*.exe
+*.msi
+*.zip
+*.rar
+*.7z
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.AppImage
+*.win
+*.yydebug
+*.ytxt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / Python tooling
+.vscode/
+.idea/
+__pycache__/
+.venv/
