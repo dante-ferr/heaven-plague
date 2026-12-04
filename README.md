@@ -1,5 +1,10 @@
 # Heaven Plague
 
+> **Status: unfinished and abandoned.** *Heaven Plague* is a large project Dante
+> started and later abandoned. It is **not a game jam entry**, it was **never
+> published**, and there is **no playable build online**. To run it, open the
+> project in **GameMaker Studio 2.3.1** (see [How to run](#how-to-run)).
+
 ## How to run
 
 This is a **GameMaker Studio 2.3** project. GameMaker games can only be compiled
@@ -119,6 +124,15 @@ Guardian*, *Bird Hunter*, *Useless Boxbot*, *Spaceship Eater*); *Heaven Plague*
 is not among them, and a GameJolt search for the title finds nothing from this
 developer.
 
+## History (pre-AI project)
+
+Dante developed *Heaven Plague* around 2020 – early 2021 (see
+[Development period](#development-period)), when he was 14–15 years old, before
+high school; he entered IFBA Campus Seabra (Técnico em Informática integrado) in
+2022. He had started programming on 21 November 2018 with a GameMaker course.
+The project predates AI coding assistants (ChatGPT launched on 30 November
+2022), so all of its code was written without AI assistance.
+
 ## Development period
 
 Estimated: **second half of 2020 (roughly Aug 2020 – early 2021)**. Evidence:
@@ -130,6 +144,7 @@ Estimated: **second half of 2020 (roughly Aug 2020 – early 2021)**. Evidence:
 | Every script uses the 2.3 `function` syntax and the project uses sequences and animation curves | Features introduced in GameMaker 2.3 (Aug 2020); consistent with the dates above. |
 | GameJolt | No page for this game, so there is no publish date. The developer's previous release, *Useless Boxbot*, was published on 2020-06-22. |
 | `options/windows`: `"(c) 2018 CompanyName"` | GameMaker template default text, **not** evidence of a 2018 date. |
+| Embedded file metadata | The sprite PNGs carry no `tIME`/`tEXt` chunks, the project has no audio files, and the only version strings are the two `IDEVersion` values above, so nothing gives a more precise date. |
 | File modification times | All are from a 2025 copy of the folder, so they say nothing about when the game was made. |
 
 ## Repository notes
